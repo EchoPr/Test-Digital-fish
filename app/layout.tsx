@@ -1,0 +1,11 @@
+import "../styles/globals.scss";
+import "../styles/task.scss";
+import React from "react";
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+    return (
+        <html lang="ru">
+        <body>{children}</body>
+        </html>
+    );
+}
